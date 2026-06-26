@@ -30,4 +30,4 @@ The app is not directed at children and does not knowingly collect any data from
 
 ## Contact
 
-Questions about this policy: **ai@excelworld.co**
+Questions about this policy: **aahad6612@gmail.com**
